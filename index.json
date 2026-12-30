@@ -1,0 +1,2480 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "updatedAt": "2026-12-29",
+  "attribution": "Track geometry \u00a9 OpenStreetMap contributors (ODbL). Start/finish & sector gates for non-verified entries are inferred from pit lane or longest straightaway and can be adjusted in CleanLap.",
+  "trackCount": 130,
+  "venueCount": 86,
+  "tracks": [
+    {
+      "id": "barber-cw",
+      "name": "Barber Motorsports Park (CW)",
+      "shortName": "Barber CW",
+      "venue": "Barber Motorsports Park",
+      "cityState": "Leeds, AL",
+      "state": "AL",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3720.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 33.532545,
+        "longitude": -86.619294
+      },
+      "version": 1,
+      "file": "tracks/barber-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "talladega-gp-ccw",
+      "name": "Talladega Gran Prix Raceway (CCW)",
+      "shortName": "Little Tally CCW",
+      "venue": "Talladega Gran Prix Raceway",
+      "cityState": "Munford, AL",
+      "state": "AL",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 2310.2,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 33.50254,
+        "longitude": -86.000154
+      },
+      "version": 1,
+      "file": "tracks/talladega-gp-ccw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "talladega-gp-cw",
+      "name": "Talladega Gran Prix Raceway (CW)",
+      "shortName": "Little Tally CW",
+      "venue": "Talladega Gran Prix Raceway",
+      "cityState": "Munford, AL",
+      "state": "AL",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2310.2,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 33.50254,
+        "longitude": -86.000154
+      },
+      "version": 1,
+      "file": "tracks/talladega-gp-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "apex-az-cw",
+      "name": "APEX Motor Club (CW)",
+      "shortName": "APEX AZ CW",
+      "venue": "APEX Motor Club",
+      "cityState": "Maricopa, AZ",
+      "state": "AZ",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3676.8,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 33.081574,
+        "longitude": -112.12624
+      },
+      "version": 1,
+      "file": "tracks/apex-az-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "amp-az-cw",
+      "name": "Arizona Motorsports Park (CW)",
+      "shortName": "AMP AZ CW",
+      "venue": "Arizona Motorsports Park",
+      "cityState": "Litchfield Park, AZ",
+      "state": "AZ",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3595.4,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 33.516559,
+        "longitude": -112.390291
+      },
+      "version": 1,
+      "file": "tracks/amp-az-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "firebird-az-east-cw",
+      "name": "Firebird Motorsports Park - East (CW)",
+      "shortName": "Firebird East CW",
+      "venue": "Firebird Motorsports Park",
+      "cityState": "Chandler, AZ",
+      "state": "AZ",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 1994.9,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 33.271959,
+        "longitude": -111.962994
+      },
+      "version": 1,
+      "file": "tracks/firebird-az-east-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "firebird-az-main-ccw",
+      "name": "Firebird Motorsports Park - Main (CCW)",
+      "shortName": "Firebird Main CCW",
+      "venue": "Firebird Motorsports Park",
+      "cityState": "Chandler, AZ",
+      "state": "AZ",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 2288.0,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 33.263571,
+        "longitude": -111.969435
+      },
+      "version": 1,
+      "file": "tracks/firebird-az-main-ccw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "firebird-az-main-cw",
+      "name": "Firebird Motorsports Park - Main (CW)",
+      "shortName": "Firebird Main CW",
+      "venue": "Firebird Motorsports Park",
+      "cityState": "Chandler, AZ",
+      "state": "AZ",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2288.0,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 33.263571,
+        "longitude": -111.969435
+      },
+      "version": 1,
+      "file": "tracks/firebird-az-main-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "firebird-az-west-cw",
+      "name": "Firebird Motorsports Park - West (CW)",
+      "shortName": "Firebird West CW",
+      "venue": "Firebird Motorsports Park",
+      "cityState": "Chandler, AZ",
+      "state": "AZ",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 1904.7,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 33.263559,
+        "longitude": -111.968916
+      },
+      "version": 1,
+      "file": "tracks/firebird-az-west-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "inde-az-cw",
+      "name": "Inde Motorsports Ranch (CW)",
+      "shortName": "Inde CW",
+      "venue": "Inde Motorsports Ranch",
+      "cityState": "Willcox, AZ",
+      "state": "AZ",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3748.4,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 32.227304,
+        "longitude": -110.00911
+      },
+      "version": 1,
+      "file": "tracks/inde-az-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "podium-club-cw",
+      "name": "Podium Club at Attesa (CW)",
+      "shortName": "Podium Club CW",
+      "venue": "Podium Club at Attesa",
+      "cityState": "Casa Grande, AZ",
+      "state": "AZ",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3797.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 32.81625,
+        "longitude": -111.834911
+      },
+      "version": 1,
+      "file": "tracks/podium-club-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "buttonwillow-ccw",
+      "name": "Buttonwillow Raceway Park (CCW)",
+      "shortName": "Buttonwillow CCW",
+      "venue": "Buttonwillow Raceway Park",
+      "cityState": "Buttonwillow, CA",
+      "state": "CA",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 4207.9,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 35.495801,
+        "longitude": -119.55585
+      },
+      "version": 1,
+      "file": "tracks/buttonwillow-ccw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "buttonwillow-cw",
+      "name": "Buttonwillow Raceway Park (CW)",
+      "shortName": "Buttonwillow CW",
+      "venue": "Buttonwillow Raceway Park",
+      "cityState": "Buttonwillow, CA",
+      "state": "CA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 4207.9,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 35.495801,
+        "longitude": -119.55585
+      },
+      "version": 1,
+      "file": "tracks/buttonwillow-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "chuckwalla-ccw",
+      "name": "Chuckwalla Valley Raceway (CCW)",
+      "shortName": "Chuckwalla CCW",
+      "venue": "Chuckwalla Valley Raceway",
+      "cityState": "Desert Center, CA",
+      "state": "CA",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 4311.3,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 33.751935,
+        "longitude": -115.315972
+      },
+      "version": 1,
+      "file": "tracks/chuckwalla-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "chuckwalla-cw",
+      "name": "Chuckwalla Valley Raceway (CW)",
+      "shortName": "Chuckwalla CW",
+      "venue": "Chuckwalla Valley Raceway",
+      "cityState": "Desert Center, CA",
+      "state": "CA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 4311.3,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 33.751935,
+        "longitude": -115.315972
+      },
+      "version": 1,
+      "file": "tracks/chuckwalla-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "sonoma-cw",
+      "name": "Sonoma Raceway (CW)",
+      "shortName": "Sonoma CW",
+      "venue": "Sonoma Raceway",
+      "cityState": "Sonoma, CA",
+      "state": "CA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 4069.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 38.162917,
+        "longitude": -122.458231
+      },
+      "version": 1,
+      "file": "tracks/sonoma-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "thermal-club-desert-cw",
+      "name": "The Thermal Club - Desert (CW)",
+      "shortName": "Thermal Desert CW",
+      "venue": "The Thermal Club",
+      "cityState": "Thermal, CA",
+      "state": "CA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 4206.6,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 33.606292,
+        "longitude": -116.152442
+      },
+      "version": 1,
+      "file": "tracks/thermal-club-desert-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "thermal-club-south-palm-ccw",
+      "name": "The Thermal Club - South Palm (CCW)",
+      "shortName": "Thermal South Palm CCW",
+      "venue": "The Thermal Club",
+      "cityState": "Thermal, CA",
+      "state": "CA",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 5853.7,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 33.602197,
+        "longitude": -116.153181
+      },
+      "version": 1,
+      "file": "tracks/thermal-club-south-palm-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "thermal-club-twin-palms-ccw",
+      "name": "The Thermal Club - Twin Palms (CCW)",
+      "shortName": "Thermal Twin Palms CCW",
+      "venue": "The Thermal Club",
+      "cityState": "Thermal, CA",
+      "state": "CA",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 7236.5,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 33.603918,
+        "longitude": -116.152824
+      },
+      "version": 1,
+      "file": "tracks/thermal-club-twin-palms-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "thunderhill-5-mile-ccw",
+      "name": "Thunderhill Raceway Park - 5-Mile (CCW)",
+      "shortName": "Thunderhill 5-Mile CCW",
+      "venue": "Thunderhill Raceway Park",
+      "cityState": "Willows, CA",
+      "state": "CA",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 7364.6,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 39.538443,
+        "longitude": -122.33586
+      },
+      "version": 1,
+      "file": "tracks/thunderhill-5-mile-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "thunderhill-east-ccw",
+      "name": "Thunderhill Raceway Park - East (CCW)",
+      "shortName": "Thunderhill East CCW",
+      "venue": "Thunderhill Raceway Park",
+      "cityState": "Willows, CA",
+      "state": "CA",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 4608.7,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 39.54032,
+        "longitude": -122.331111
+      },
+      "version": 1,
+      "file": "tracks/thunderhill-east-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "thunderhill-west-ccw",
+      "name": "Thunderhill Raceway Park - West (CCW)",
+      "shortName": "Thunderhill West CCW",
+      "venue": "Thunderhill Raceway Park",
+      "cityState": "Willows, CA",
+      "state": "CA",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 2337.7,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 39.537084,
+        "longitude": -122.340247
+      },
+      "version": 1,
+      "file": "tracks/thunderhill-west-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "laguna-seca-ccw",
+      "name": "WeatherTech Raceway Laguna Seca (CCW)",
+      "shortName": "Laguna Seca CCW",
+      "venue": "WeatherTech Raceway Laguna Seca",
+      "cityState": "Monterey, CA",
+      "state": "CA",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 3600.9,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 36.583971,
+        "longitude": -121.753323
+      },
+      "version": 1,
+      "file": "tracks/laguna-seca-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "willow-springs-big-willow-cw",
+      "name": "Willow Springs International Raceway - Big Willow (CW)",
+      "shortName": "Willow Springs Big Willow CW",
+      "venue": "Willow Springs International Raceway",
+      "cityState": "Rosamond, CA",
+      "state": "CA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3943.9,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 34.873029,
+        "longitude": -118.265319
+      },
+      "version": 1,
+      "file": "tracks/willow-springs-big-willow-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "willow-springs-horse-thief-mile-cw",
+      "name": "Willow Springs International Raceway - Horse Thief Mile (CW)",
+      "shortName": "Willow Springs Horse Thie CW",
+      "venue": "Willow Springs International Raceway",
+      "cityState": "Rosamond, CA",
+      "state": "CA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 1973.2,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 34.876566,
+        "longitude": -118.25965
+      },
+      "version": 1,
+      "file": "tracks/willow-springs-horse-thief-mile-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "willow-springs-streets-of-willow-cw",
+      "name": "Willow Springs International Raceway - Streets of Willow (CW)",
+      "shortName": "Willow Springs Streets of CW",
+      "venue": "Willow Springs International Raceway",
+      "cityState": "Rosamond, CA",
+      "state": "CA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2575.6,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 34.877428,
+        "longitude": -118.259517
+      },
+      "version": 1,
+      "file": "tracks/willow-springs-streets-of-willow-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "aspen-co-cw",
+      "name": "Aspen Motorsports Park (CW)",
+      "shortName": "Aspen CW",
+      "venue": "Aspen Motorsports Park",
+      "cityState": "Woody Creek, CO",
+      "state": "CO",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 1679.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 39.264232,
+        "longitude": -106.8805
+      },
+      "version": 1,
+      "file": "tracks/aspen-co-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "high-plains-ccw",
+      "name": "High Plains Raceway (CCW)",
+      "shortName": "HPR CCW",
+      "venue": "High Plains Raceway",
+      "cityState": "Deer Trail, CO",
+      "state": "CO",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 4100.0,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 39.73629,
+        "longitude": -103.898388
+      },
+      "version": 1,
+      "file": "tracks/high-plains-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "high-plains-cw",
+      "name": "High Plains Raceway (CW)",
+      "shortName": "HPR CW",
+      "venue": "High Plains Raceway",
+      "cityState": "Deer Trail, CO",
+      "state": "CO",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 4100.0,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 39.73629,
+        "longitude": -103.898388
+      },
+      "version": 1,
+      "file": "tracks/high-plains-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "la-junta-cw",
+      "name": "La Junta Raceway (CW)",
+      "shortName": "La Junta CW",
+      "venue": "La Junta Raceway",
+      "cityState": "La Junta, CO",
+      "state": "CO",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2049.3,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 38.042675,
+        "longitude": -103.521825
+      },
+      "version": 1,
+      "file": "tracks/la-junta-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "ppir-cw",
+      "name": "Pikes Peak International Raceway (CW)",
+      "shortName": "PPIR CW",
+      "venue": "Pikes Peak International Raceway",
+      "cityState": "Fountain, CO",
+      "state": "CO",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2429.3,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 38.592232,
+        "longitude": -104.676801
+      },
+      "version": 1,
+      "file": "tracks/ppir-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "pueblo-co-ccw",
+      "name": "Pueblo Motorsports Park (CCW)",
+      "shortName": "Pueblo CCW",
+      "venue": "Pueblo Motorsports Park",
+      "cityState": "Pueblo, CO",
+      "state": "CO",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 3513.6,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 38.303717,
+        "longitude": -104.675704
+      },
+      "version": 1,
+      "file": "tracks/pueblo-co-ccw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "lime-rock-cw",
+      "name": "Lime Rock Park (CW)",
+      "shortName": "Lime Rock CW",
+      "venue": "Lime Rock Park",
+      "cityState": "Lakeville, CT",
+      "state": "CT",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2411.4,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 41.927209,
+        "longitude": -73.38328
+      },
+      "version": 1,
+      "file": "tracks/lime-rock-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "thompson-cw",
+      "name": "Thompson Speedway Motorsports Park (CW)",
+      "shortName": "Thompson CW",
+      "venue": "Thompson Speedway Motorsports Park",
+      "cityState": "Thompson, CT",
+      "state": "CT",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2681.0,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 41.981169,
+        "longitude": -71.8263
+      },
+      "version": 1,
+      "file": "tracks/thompson-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "circuit-florida-cw",
+      "name": "Circuit Florida (CW)",
+      "shortName": "Circuit FL CW",
+      "venue": "Circuit Florida",
+      "cityState": "Auburndale, FL",
+      "state": "FL",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2728.2,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 28.155781,
+        "longitude": -81.814306
+      },
+      "version": 1,
+      "file": "tracks/circuit-florida-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "daytona-ccw",
+      "name": "Daytona International Speedway (CCW)",
+      "shortName": "Daytona CCW",
+      "venue": "Daytona International Speedway",
+      "cityState": "Daytona Beach, FL",
+      "state": "FL",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 5775.9,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 29.184677,
+        "longitude": -81.070068
+      },
+      "version": 1,
+      "file": "tracks/daytona-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "homestead-ccw",
+      "name": "Homestead-Miami Speedway (CCW)",
+      "shortName": "Homestead CCW",
+      "venue": "Homestead-Miami Speedway",
+      "cityState": "Homestead, FL",
+      "state": "FL",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 3666.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 25.451953,
+        "longitude": -80.408439
+      },
+      "version": 1,
+      "file": "tracks/homestead-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "jenningsgp-ccw",
+      "name": "JenningsGP (CCW)",
+      "shortName": "JenningsGP CCW",
+      "venue": "JenningsGP",
+      "cityState": "Jennings, FL",
+      "state": "FL",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 3046.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 30.576552,
+        "longitude": -83.15665
+      },
+      "version": 1,
+      "file": "tracks/jenningsgp-ccw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "sebring-cw",
+      "name": "Sebring International Raceway (CW)",
+      "shortName": "Sebring CW",
+      "venue": "Sebring International Raceway",
+      "cityState": "Sebring, FL",
+      "state": "FL",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 5865.7,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 27.452866,
+        "longitude": -81.351707
+      },
+      "version": 1,
+      "file": "tracks/sebring-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "concours-club-cw",
+      "name": "The Concours Club (CW)",
+      "shortName": "Concours CW",
+      "venue": "The Concours Club",
+      "cityState": "Opa-locka, FL",
+      "state": "FL",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3052.6,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 25.904158,
+        "longitude": -80.262785
+      },
+      "version": 1,
+      "file": "tracks/concours-club-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "amp-ga-ccw",
+      "name": "Atlanta Motorsports Park (CCW)",
+      "shortName": "AMP GA CCW",
+      "venue": "Atlanta Motorsports Park",
+      "cityState": "Dawsonville, GA",
+      "state": "GA",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 2952.3,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 34.435442,
+        "longitude": -84.177598
+      },
+      "version": 1,
+      "file": "tracks/amp-ga-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "road-atlanta-cw",
+      "name": "Michelin Raceway Road Atlanta (CW)",
+      "shortName": "Road Atlanta CW",
+      "venue": "Michelin Raceway Road Atlanta",
+      "cityState": "Braselton, GA",
+      "state": "GA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 4203.7,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 34.143979,
+        "longitude": -83.815424
+      },
+      "version": 1,
+      "file": "tracks/road-atlanta-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "roebling-road-cw",
+      "name": "Roebling Road Raceway (CW)",
+      "shortName": "Roebling CW",
+      "venue": "Roebling Road Raceway",
+      "cityState": "Bloomingdale, GA",
+      "state": "GA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3283.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 32.168593,
+        "longitude": -81.321808
+      },
+      "version": 1,
+      "file": "tracks/roebling-road-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "i29-speedway-cw",
+      "name": "I-29 Speedway (CW)",
+      "shortName": "I-29 CW",
+      "venue": "I-29 Speedway",
+      "cityState": "Pacific Junction, IA",
+      "state": "IA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3639.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 41.026118,
+        "longitude": -95.818546
+      },
+      "version": 1,
+      "file": "tracks/i29-speedway-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "autobahn-full-ccw",
+      "name": "Autobahn Country Club - Full (CCW)",
+      "shortName": "Autobahn Full CCW",
+      "venue": "Autobahn Country Club",
+      "cityState": "Joliet, IL",
+      "state": "IL",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 5787.3,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 41.454934,
+        "longitude": -88.127003
+      },
+      "version": 1,
+      "file": "tracks/autobahn-full-ccw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "autobahn-full-cw",
+      "name": "Autobahn Country Club - Full (CW)",
+      "shortName": "Autobahn Full CW",
+      "venue": "Autobahn Country Club",
+      "cityState": "Joliet, IL",
+      "state": "IL",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 5787.3,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 41.454934,
+        "longitude": -88.127003
+      },
+      "version": 1,
+      "file": "tracks/autobahn-full-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "autobahn-north-ccw",
+      "name": "Autobahn Country Club - North (CCW)",
+      "shortName": "Autobahn North CCW",
+      "venue": "Autobahn Country Club",
+      "cityState": "Joliet, IL",
+      "state": "IL",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 3415.6,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 41.457311,
+        "longitude": -88.124887
+      },
+      "version": 1,
+      "file": "tracks/autobahn-north-ccw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "autobahn-south-ccw",
+      "name": "Autobahn Country Club - South (CCW)",
+      "shortName": "Autobahn South CCW",
+      "venue": "Autobahn Country Club",
+      "cityState": "Joliet, IL",
+      "state": "IL",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 3419.9,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 41.45285,
+        "longitude": -88.129467
+      },
+      "version": 1,
+      "file": "tracks/autobahn-south-ccw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "blackhawk-farms-cw",
+      "name": "Blackhawk Farms Raceway (CW)",
+      "shortName": "Blackhawk CW",
+      "venue": "Blackhawk Farms Raceway",
+      "cityState": "South Beloit, IL",
+      "state": "IL",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2744.6,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 42.488387,
+        "longitude": -89.114111
+      },
+      "version": 1,
+      "file": "tracks/blackhawk-farms-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "wwt-raceway-cw",
+      "name": "World Wide Technology Raceway (CW)",
+      "shortName": "WWT Gateway CW",
+      "venue": "World Wide Technology Raceway",
+      "cityState": "Madison, IL",
+      "state": "IL",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2809.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 38.651331,
+        "longitude": -90.135556
+      },
+      "version": 1,
+      "file": "tracks/wwt-raceway-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "ims-cw",
+      "name": "Indianapolis Motor Speedway (CW)",
+      "shortName": "IMS CW",
+      "venue": "Indianapolis Motor Speedway",
+      "cityState": "Speedway, IN",
+      "state": "IN",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 4239.5,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 39.794689,
+        "longitude": -86.235631
+      },
+      "version": 1,
+      "file": "tracks/ims-cw.json",
+      "verificationStatus": "osm_named_sf_straight"
+    },
+    {
+      "id": "putnam-park-cw",
+      "name": "Putnam Park Road Course (CW)",
+      "shortName": "Putnam Park CW",
+      "venue": "Putnam Park Road Course",
+      "cityState": "Greencastle, IN",
+      "state": "IN",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2982.5,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 39.583632,
+        "longitude": -86.743927
+      },
+      "version": 1,
+      "file": "tracks/putnam-park-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "heartland-ccw",
+      "name": "Heartland Motorsports Park (CCW)",
+      "shortName": "Heartland CCW",
+      "venue": "Heartland Motorsports Park",
+      "cityState": "Topeka, KS",
+      "state": "KS",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 3967.7,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 38.924671,
+        "longitude": -95.674299
+      },
+      "version": 1,
+      "file": "tracks/heartland-ccw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "ncm-east-cw",
+      "name": "NCM Motorsports Park - East (CW)",
+      "shortName": "NCM East CW",
+      "venue": "NCM Motorsports Park",
+      "cityState": "Bowling Green, KY",
+      "state": "KY",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 4067.4,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 37.002929,
+        "longitude": -86.366698
+      },
+      "version": 1,
+      "file": "tracks/ncm-east-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "ncm-grand-full-cw",
+      "name": "NCM Motorsports Park - Grand Full (CW)",
+      "shortName": "NCM Grand Full CW",
+      "venue": "NCM Motorsports Park",
+      "cityState": "Bowling Green, KY",
+      "state": "KY",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 5038.0,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 37.00323,
+        "longitude": -86.366782
+      },
+      "version": 1,
+      "file": "tracks/ncm-grand-full-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "ncm-west-cw",
+      "name": "NCM Motorsports Park - West (CW)",
+      "shortName": "NCM West CW",
+      "venue": "NCM Motorsports Park",
+      "cityState": "Bowling Green, KY",
+      "state": "KY",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 4663.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 37.002683,
+        "longitude": -86.368481
+      },
+      "version": 1,
+      "file": "tracks/ncm-west-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "nola-cw",
+      "name": "NOLA Motorsports Park (CW)",
+      "shortName": "NOLA CW",
+      "venue": "NOLA Motorsports Park",
+      "cityState": "Avondale, LA",
+      "state": "LA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 4442.4,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 29.884748,
+        "longitude": -90.202503
+      },
+      "version": 1,
+      "file": "tracks/nola-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "palmer-ccw",
+      "name": "Palmer Motorsports Park (CCW)",
+      "shortName": "Palmer CCW",
+      "venue": "Palmer Motorsports Park",
+      "cityState": "Palmer, MA",
+      "state": "MA",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 3666.3,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 42.236703,
+        "longitude": -72.243353
+      },
+      "version": 1,
+      "file": "tracks/palmer-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "palmer-cw",
+      "name": "Palmer Motorsports Park (CW)",
+      "shortName": "Palmer CW",
+      "venue": "Palmer Motorsports Park",
+      "cityState": "Palmer, MA",
+      "state": "MA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3666.3,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 42.236703,
+        "longitude": -72.243353
+      },
+      "version": 1,
+      "file": "tracks/palmer-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "gingerman-cw",
+      "name": "GingerMan Raceway (CW)",
+      "shortName": "GingerMan CW",
+      "venue": "GingerMan Raceway",
+      "cityState": "South Haven, MI",
+      "state": "MI",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3521.4,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 42.408377,
+        "longitude": -86.137407
+      },
+      "version": 1,
+      "file": "tracks/gingerman-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "grattan-ccw",
+      "name": "Grattan Raceway (CCW)",
+      "shortName": "Grattan CCW",
+      "venue": "Grattan Raceway",
+      "cityState": "Belding, MI",
+      "state": "MI",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 2920.3,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 43.095274,
+        "longitude": -85.385342
+      },
+      "version": 1,
+      "file": "tracks/grattan-ccw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "grattan-cw",
+      "name": "Grattan Raceway (CW)",
+      "shortName": "Grattan CW",
+      "venue": "Grattan Raceway",
+      "cityState": "Belding, MI",
+      "state": "MI",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2920.3,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 43.095274,
+        "longitude": -85.385342
+      },
+      "version": 1,
+      "file": "tracks/grattan-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "m1-concourse-cw",
+      "name": "M1 Concourse (CW)",
+      "shortName": "M1 CW",
+      "venue": "M1 Concourse",
+      "cityState": "Pontiac, MI",
+      "state": "MI",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2292.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 42.622526,
+        "longitude": -83.285822
+      },
+      "version": 1,
+      "file": "tracks/m1-concourse-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "waterford-hills-cw",
+      "name": "Waterford Hills Road Racing (CW)",
+      "shortName": "Waterford CW",
+      "venue": "Waterford Hills Road Racing",
+      "cityState": "Clarkston, MI",
+      "state": "MI",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 1568.7,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 42.709702,
+        "longitude": -83.391428
+      },
+      "version": 1,
+      "file": "tracks/waterford-hills-cw.json",
+      "verificationStatus": "osm_named_sf_straight"
+    },
+    {
+      "id": "brainerd-competition-cw",
+      "name": "Brainerd International Raceway - Competition (CW)",
+      "shortName": "Brainerd Competitio CW",
+      "venue": "Brainerd International Raceway",
+      "cityState": "Brainerd, MN",
+      "state": "MN",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3892.0,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 46.41485,
+        "longitude": -94.274511
+      },
+      "version": 1,
+      "file": "tracks/brainerd-competition-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "brainerd-donnybrooke-cw",
+      "name": "Brainerd International Raceway - Donnybrooke (CW)",
+      "shortName": "Brainerd Donnybrook CW",
+      "venue": "Brainerd International Raceway",
+      "cityState": "Brainerd, MN",
+      "state": "MN",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 4804.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 46.416143,
+        "longitude": -94.275419
+      },
+      "version": 1,
+      "file": "tracks/brainerd-donnybrooke-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "ozarks-full-cw",
+      "name": "Ozarks International Raceway - Full (CW)",
+      "shortName": "Ozarks Full CW",
+      "venue": "Ozarks International Raceway",
+      "cityState": "Gravois Mills, MO",
+      "state": "MO",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 6336.5,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 38.274673,
+        "longitude": -92.88856
+      },
+      "version": 1,
+      "file": "tracks/ozarks-full-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "ozarks-shorter-cw",
+      "name": "Ozarks International Raceway - Shorter (CW)",
+      "shortName": "Ozarks Shorter CW",
+      "venue": "Ozarks International Raceway",
+      "cityState": "Gravois Mills, MO",
+      "state": "MO",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 4253.9,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 38.275203,
+        "longitude": -92.888745
+      },
+      "version": 1,
+      "file": "tracks/ozarks-shorter-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "charlotte-ccw",
+      "name": "Charlotte Motor Speedway (CCW)",
+      "shortName": "Charlotte CCW",
+      "venue": "Charlotte Motor Speedway",
+      "cityState": "Concord, NC",
+      "state": "NC",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 4292.5,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 35.350801,
+        "longitude": -80.683244
+      },
+      "version": 1,
+      "file": "tracks/charlotte-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "nccar-ccw",
+      "name": "NCCAR (CCW)",
+      "shortName": "NCCAR CCW",
+      "venue": "NCCAR",
+      "cityState": "Garysburg, NC",
+      "state": "NC",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 3270.7,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 36.480755,
+        "longitude": -77.578081
+      },
+      "version": 1,
+      "file": "tracks/nccar-ccw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "nccar-cw",
+      "name": "NCCAR (CW)",
+      "shortName": "NCCAR CW",
+      "venue": "NCCAR",
+      "cityState": "Garysburg, NC",
+      "state": "NC",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3270.7,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 36.480755,
+        "longitude": -77.578081
+      },
+      "version": 1,
+      "file": "tracks/nccar-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "rockingham-ccw",
+      "name": "Rockingham Speedway (CCW)",
+      "shortName": "Rockingham CCW",
+      "venue": "Rockingham Speedway",
+      "cityState": "Rockingham, NC",
+      "state": "NC",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 2329.9,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 34.974398,
+        "longitude": -79.610195
+      },
+      "version": 1,
+      "file": "tracks/rockingham-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "hastings-cw",
+      "name": "Motorsport Park Hastings (CW)",
+      "shortName": "Hastings CW",
+      "venue": "Motorsport Park Hastings",
+      "cityState": "Hastings, NE",
+      "state": "NE",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3366.6,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 40.579047,
+        "longitude": -98.349997
+      },
+      "version": 1,
+      "file": "tracks/hastings-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "canaan-cw",
+      "name": "Canaan Motor Club (CW)",
+      "shortName": "Canaan CW",
+      "venue": "Canaan Motor Club",
+      "cityState": "Canaan, NH",
+      "state": "NH",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 1912.5,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 43.650368,
+        "longitude": -71.999728
+      },
+      "version": 1,
+      "file": "tracks/canaan-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "club-motorsports-cw",
+      "name": "Club Motorsports (CW)",
+      "shortName": "Club MS CW",
+      "venue": "Club Motorsports",
+      "cityState": "Tamworth, NH",
+      "state": "NH",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3601.7,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 43.820509,
+        "longitude": -71.244908
+      },
+      "version": 1,
+      "file": "tracks/club-motorsports-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "nhms-ccw",
+      "name": "New Hampshire Motor Speedway (CCW)",
+      "shortName": "NHMS CCW",
+      "venue": "New Hampshire Motor Speedway",
+      "cityState": "Loudon, NH",
+      "state": "NH",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 2808.6,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 43.362591,
+        "longitude": -71.459486
+      },
+      "version": 1,
+      "file": "tracks/nhms-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "njmp-lightning-cw",
+      "name": "New Jersey Motorsports Park - Lightning (CW)",
+      "shortName": "NJMP Lightning CW",
+      "venue": "New Jersey Motorsports Park",
+      "cityState": "Millville, NJ",
+      "state": "NJ",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2999.4,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 39.363614,
+        "longitude": -75.055856
+      },
+      "version": 1,
+      "file": "tracks/njmp-lightning-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "njmp-thunderbolt-cw",
+      "name": "New Jersey Motorsports Park - Thunderbolt (CW)",
+      "shortName": "NJMP Thunderbol CW",
+      "venue": "New Jersey Motorsports Park",
+      "cityState": "Millville, NJ",
+      "state": "NJ",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3500.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 39.360902,
+        "longitude": -75.069731
+      },
+      "version": 1,
+      "file": "tracks/njmp-thunderbolt-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "arroyo-seco-cw",
+      "name": "Arroyo Seco Raceway (CW)",
+      "shortName": "Arroyo Seco CW",
+      "venue": "Arroyo Seco Raceway",
+      "cityState": "Deming, NM",
+      "state": "NM",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2206.8,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 32.237043,
+        "longitude": -107.427662
+      },
+      "version": 1,
+      "file": "tracks/arroyo-seco-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "sandia-cw",
+      "name": "Sandia Speedway (CW)",
+      "shortName": "Sandia CW",
+      "venue": "Sandia Speedway",
+      "cityState": "Albuquerque, NM",
+      "state": "NM",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2802.7,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 35.020843,
+        "longitude": -106.857381
+      },
+      "version": 1,
+      "file": "tracks/sandia-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "lvms-ccw",
+      "name": "Las Vegas Motor Speedway (CCW)",
+      "shortName": "LVMS CCW",
+      "venue": "Las Vegas Motor Speedway",
+      "cityState": "Las Vegas, NV",
+      "state": "NV",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 3912.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 36.269937,
+        "longitude": -115.018355
+      },
+      "version": 1,
+      "file": "tracks/lvms-ccw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "lvms-cw",
+      "name": "Las Vegas Motor Speedway (CW)",
+      "shortName": "LVMS CW",
+      "venue": "Las Vegas Motor Speedway",
+      "cityState": "Las Vegas, NV",
+      "state": "NV",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3912.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 36.269937,
+        "longitude": -115.018355
+      },
+      "version": 1,
+      "file": "tracks/lvms-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "spring-mountain-charleston-peak-full-ccw",
+      "name": "Spring Mountain Motor Resort - Charleston Peak Full (CCW)",
+      "shortName": "Spring Mtn Charleston CCW",
+      "venue": "Spring Mountain Motor Resort",
+      "cityState": "Pahrump, NV",
+      "state": "NV",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 8476.5,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 36.175778,
+        "longitude": -115.911384
+      },
+      "version": 1,
+      "file": "tracks/spring-mountain-charleston-peak-full-ccw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "spring-mountain-charleston-peak-full-cw",
+      "name": "Spring Mountain Motor Resort - Charleston Peak Full (CW)",
+      "shortName": "Spring Mtn Charleston CW",
+      "venue": "Spring Mountain Motor Resort",
+      "cityState": "Pahrump, NV",
+      "state": "NV",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 8476.5,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 36.175778,
+        "longitude": -115.911384
+      },
+      "version": 1,
+      "file": "tracks/spring-mountain-charleston-peak-full-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "spring-mountain-east-cw",
+      "name": "Spring Mountain Motor Resort - East (CW)",
+      "shortName": "Spring Mtn East CW",
+      "venue": "Spring Mountain Motor Resort",
+      "cityState": "Pahrump, NV",
+      "state": "NV",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 5579.7,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 36.178724,
+        "longitude": -115.90968
+      },
+      "version": 1,
+      "file": "tracks/spring-mountain-east-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "spring-mountain-west-cw",
+      "name": "Spring Mountain Motor Resort - West (CW)",
+      "shortName": "Spring Mtn West CW",
+      "venue": "Spring Mountain Motor Resort",
+      "cityState": "Pahrump, NV",
+      "state": "NV",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 6074.9,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 36.176512,
+        "longitude": -115.912108
+      },
+      "version": 1,
+      "file": "tracks/spring-mountain-west-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "monticello-cw",
+      "name": "Monticello Motor Club (CW)",
+      "shortName": "Monticello CW",
+      "venue": "Monticello Motor Club",
+      "cityState": "Monticello, NY",
+      "state": "NY",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 5573.7,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 41.623069,
+        "longitude": -74.699362
+      },
+      "version": 1,
+      "file": "tracks/monticello-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "pineview-run-cw",
+      "name": "Pineview Run Auto & Country Club (CW)",
+      "shortName": "Pineview Run CW",
+      "venue": "Pineview Run Auto & Country Club",
+      "cityState": "La Fayette, NY",
+      "state": "NY",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 1613.6,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 42.878933,
+        "longitude": -76.180575
+      },
+      "version": 1,
+      "file": "tracks/pineview-run-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "watkins-glen-cw",
+      "name": "Watkins Glen International (CW)",
+      "shortName": "Watkins Glen CW",
+      "venue": "Watkins Glen International",
+      "cityState": "Watkins Glen, NY",
+      "state": "NY",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 5472.8,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 42.336365,
+        "longitude": -76.924551
+      },
+      "version": 1,
+      "file": "tracks/watkins-glen-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "mid-ohio-cw",
+      "name": "Mid-Ohio Sports Car Course (CW)",
+      "shortName": "Mid-Ohio CW",
+      "venue": "Mid-Ohio Sports Car Course",
+      "cityState": "Lexington, OH",
+      "state": "OH",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3646.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 40.689966,
+        "longitude": -82.636006
+      },
+      "version": 1,
+      "file": "tracks/mid-ohio-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "nelson-ledges-cw",
+      "name": "Nelson Ledges Road Course (CW)",
+      "shortName": "Nelson Ledges CW",
+      "venue": "Nelson Ledges Road Course",
+      "cityState": "Garrettsville, OH",
+      "state": "OH",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2916.2,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 41.305472,
+        "longitude": -81.018101
+      },
+      "version": 1,
+      "file": "tracks/nelson-ledges-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "hallett-ccw",
+      "name": "Hallett Motor Racing Circuit (CCW)",
+      "shortName": "Hallett CCW",
+      "venue": "Hallett Motor Racing Circuit",
+      "cityState": "Jennings, OK",
+      "state": "OK",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 2832.8,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 36.220966,
+        "longitude": -96.594053
+      },
+      "version": 1,
+      "file": "tracks/hallett-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "hallett-cw",
+      "name": "Hallett Motor Racing Circuit (CW)",
+      "shortName": "Hallett CW",
+      "venue": "Hallett Motor Racing Circuit",
+      "cityState": "Jennings, OK",
+      "state": "OK",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2832.8,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 36.220966,
+        "longitude": -96.594053
+      },
+      "version": 1,
+      "file": "tracks/hallett-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "orp-ccw",
+      "name": "Oregon Raceway Park (CCW)",
+      "shortName": "ORP CCW",
+      "venue": "Oregon Raceway Park",
+      "cityState": "Grass Valley, OR",
+      "state": "OR",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 3696.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 45.367409,
+        "longitude": -120.745583
+      },
+      "version": 1,
+      "file": "tracks/orp-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "orp-cw",
+      "name": "Oregon Raceway Park (CW)",
+      "shortName": "ORP CW",
+      "venue": "Oregon Raceway Park",
+      "cityState": "Grass Valley, OR",
+      "state": "OR",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3696.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 45.367409,
+        "longitude": -120.745583
+      },
+      "version": 1,
+      "file": "tracks/orp-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "pir-cw",
+      "name": "Portland International Raceway (CW)",
+      "shortName": "PIR CW",
+      "venue": "Portland International Raceway",
+      "cityState": "Portland, OR",
+      "state": "OR",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3159.0,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 45.597015,
+        "longitude": -122.696353
+      },
+      "version": 1,
+      "file": "tracks/pir-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "pittrace-full-cw",
+      "name": "Pittsburgh International Race Complex - Full (CW)",
+      "shortName": "PittRace Full CW",
+      "venue": "Pittsburgh International Race Complex",
+      "cityState": "Wampum, PA",
+      "state": "PA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 4381.3,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 40.846707,
+        "longitude": -80.348119
+      },
+      "version": 1,
+      "file": "tracks/pittrace-full-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "pittrace-north-cw",
+      "name": "Pittsburgh International Race Complex - North (CW)",
+      "shortName": "PittRace North CW",
+      "venue": "Pittsburgh International Race Complex",
+      "cityState": "Wampum, PA",
+      "state": "PA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2809.3,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 40.849049,
+        "longitude": -80.349947
+      },
+      "version": 1,
+      "file": "tracks/pittrace-north-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "pocono-full-ccw",
+      "name": "Pocono Raceway - Full (CCW)",
+      "shortName": "Pocono Full CCW",
+      "venue": "Pocono Raceway",
+      "cityState": "Long Pond, PA",
+      "state": "PA",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 5663.5,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 41.055945,
+        "longitude": -75.508499
+      },
+      "version": 1,
+      "file": "tracks/pocono-full-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "pocono-north-ccw",
+      "name": "Pocono Raceway - North (CCW)",
+      "shortName": "Pocono North CCW",
+      "venue": "Pocono Raceway",
+      "cityState": "Long Pond, PA",
+      "state": "PA",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 4325.8,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 41.055391,
+        "longitude": -75.508291
+      },
+      "version": 1,
+      "file": "tracks/pocono-north-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "cmp-cw",
+      "name": "Carolina Motorsports Park (CW)",
+      "shortName": "CMP CW",
+      "venue": "Carolina Motorsports Park",
+      "cityState": "Kershaw, SC",
+      "state": "SC",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3676.5,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 34.487645,
+        "longitude": -80.594879
+      },
+      "version": 1,
+      "file": "tracks/cmp-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "flatrock-ccw",
+      "name": "Flatrock Motorclub (CCW)",
+      "shortName": "Flatrock CCW",
+      "venue": "Flatrock Motorclub",
+      "cityState": "Rockwood, TN",
+      "state": "TN",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 5629.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 35.883208,
+        "longitude": -84.75276
+      },
+      "version": 1,
+      "file": "tracks/flatrock-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "nashville-ss-ccw",
+      "name": "Nashville Superspeedway (CCW)",
+      "shortName": "Nashville SS CCW",
+      "venue": "Nashville Superspeedway",
+      "cityState": "Lebanon, TN",
+      "state": "TN",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 2116.3,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 36.046303,
+        "longitude": -86.406988
+      },
+      "version": 1,
+      "file": "tracks/nashville-ss-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "cota-ccw",
+      "name": "Circuit of the Americas (CCW)",
+      "shortName": "COTA CCW",
+      "venue": "Circuit of the Americas",
+      "cityState": "Austin, TX",
+      "state": "TX",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 5501.9,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 30.13528,
+        "longitude": -97.634989
+      },
+      "version": 1,
+      "file": "tracks/cota-ccw.json",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ecr-ccw",
+      "name": "Eagles Canyon Raceway (CCW)",
+      "shortName": "ECR CCW",
+      "venue": "Eagles Canyon Raceway",
+      "cityState": "Decatur, TX",
+      "state": "TX",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 4285.8,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 33.368798,
+        "longitude": -97.432758
+      },
+      "version": 1,
+      "file": "tracks/ecr-ccw.json",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "g2-cw",
+      "name": "G2 Motorsports Park (CW)",
+      "shortName": "G2 CW",
+      "venue": "G2 Motorsports Park",
+      "cityState": "Anna, TX",
+      "state": "TX",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 4772.2,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 33.363557,
+        "longitude": -96.449953
+      },
+      "version": 1,
+      "file": "tracks/g2-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "h2r-ccw",
+      "name": "Harris Hill Raceway (CCW)",
+      "shortName": "H2R CCW",
+      "venue": "Harris Hill Raceway",
+      "cityState": "San Marcos, TX",
+      "state": "TX",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 2920.2,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 29.918124,
+        "longitude": -97.872403
+      },
+      "version": 1,
+      "file": "tracks/h2r-ccw.json",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "h2r-cw",
+      "name": "Harris Hill Raceway (CW)",
+      "shortName": "H2R CW",
+      "venue": "Harris Hill Raceway",
+      "cityState": "San Marcos, TX",
+      "state": "TX",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2920.2,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 29.918124,
+        "longitude": -97.872403
+      },
+      "version": 1,
+      "file": "tracks/h2r-cw.json",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "msr-cresson-1-3-cw",
+      "name": "Motorsport Ranch Cresson - 1.3 (CW)",
+      "shortName": "MSR Cresson 1.3 CW",
+      "venue": "Motorsport Ranch Cresson",
+      "cityState": "Cresson, TX",
+      "state": "TX",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2367.4,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 32.52279,
+        "longitude": -97.621633
+      },
+      "version": 1,
+      "file": "tracks/msr-cresson-1-3-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "msr-cresson-1-7-cw",
+      "name": "Motorsport Ranch Cresson - 1.7 (CW)",
+      "shortName": "MSR Cresson 1.7 CW",
+      "venue": "Motorsport Ranch Cresson",
+      "cityState": "Cresson, TX",
+      "state": "TX",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3207.4,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 32.522391,
+        "longitude": -97.615552
+      },
+      "version": 1,
+      "file": "tracks/msr-cresson-1-7-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "msr-cresson-3-1-ccw",
+      "name": "Motorsport Ranch Cresson - 3.1 (CCW)",
+      "shortName": "MSR Cresson 3.1 CCW",
+      "venue": "Motorsport Ranch Cresson",
+      "cityState": "Cresson, TX",
+      "state": "TX",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 4912.6,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 32.522735,
+        "longitude": -97.618661
+      },
+      "version": 1,
+      "file": "tracks/msr-cresson-3-1-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "msr-cresson-3-1-cw",
+      "name": "Motorsport Ranch Cresson - 3.1 (CW)",
+      "shortName": "MSR Cresson 3.1 CW",
+      "venue": "Motorsport Ranch Cresson",
+      "cityState": "Cresson, TX",
+      "state": "TX",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 4912.6,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 32.522735,
+        "longitude": -97.618661
+      },
+      "version": 1,
+      "file": "tracks/msr-cresson-3-1-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "msrh-ccw",
+      "name": "MSR Houston (CCW)",
+      "shortName": "MSRH CCW",
+      "venue": "MSR Houston",
+      "cityState": "Angleton, TX",
+      "state": "TX",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 3794.7,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 29.278567,
+        "longitude": -95.420625
+      },
+      "version": 1,
+      "file": "tracks/msrh-ccw.json",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "msrh-cw",
+      "name": "MSR Houston (CW)",
+      "shortName": "MSRH CW",
+      "venue": "MSR Houston",
+      "cityState": "Angleton, TX",
+      "state": "TX",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3794.7,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 29.278567,
+        "longitude": -95.420625
+      },
+      "version": 1,
+      "file": "tracks/msrh-cw.json",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "tms-ccw",
+      "name": "Texas Motor Speedway (CCW)",
+      "shortName": "TMS CCW",
+      "venue": "Texas Motor Speedway",
+      "cityState": "Fort Worth, TX",
+      "state": "TX",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 3786.6,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 33.036791,
+        "longitude": -97.280953
+      },
+      "version": 1,
+      "file": "tracks/tms-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "umc-east-ccw",
+      "name": "Utah Motorsports Campus - East (CCW)",
+      "shortName": "UMC East CCW",
+      "venue": "Utah Motorsports Campus",
+      "cityState": "Grantsville, UT",
+      "state": "UT",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 3585.1,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 40.580054,
+        "longitude": -112.374732
+      },
+      "version": 1,
+      "file": "tracks/umc-east-ccw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "umc-full-ccw",
+      "name": "Utah Motorsports Campus - Full (CCW)",
+      "shortName": "UMC Full CCW",
+      "venue": "Utah Motorsports Campus",
+      "cityState": "Grantsville, UT",
+      "state": "UT",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 7203.9,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 40.579958,
+        "longitude": -112.378148
+      },
+      "version": 1,
+      "file": "tracks/umc-full-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "umc-outer-ccw",
+      "name": "Utah Motorsports Campus - Outer (CCW)",
+      "shortName": "UMC Outer CCW",
+      "venue": "Utah Motorsports Campus",
+      "cityState": "Grantsville, UT",
+      "state": "UT",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 4893.4,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 40.579707,
+        "longitude": -112.37867
+      },
+      "version": 1,
+      "file": "tracks/umc-outer-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "dominion-cw",
+      "name": "Dominion Raceway (CW)",
+      "shortName": "Dominion CW",
+      "venue": "Dominion Raceway",
+      "cityState": "Thornburg, VA",
+      "state": "VA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3183.5,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 38.14063,
+        "longitude": -77.502874
+      },
+      "version": 1,
+      "file": "tracks/dominion-cw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "vir-full-cw",
+      "name": "VIRginia International Raceway - Full (CW)",
+      "shortName": "VIR Full CW",
+      "venue": "VIRginia International Raceway",
+      "cityState": "Alton, VA",
+      "state": "VA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 5576.2,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 36.562943,
+        "longitude": -79.206612
+      },
+      "version": 1,
+      "file": "tracks/vir-full-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "vir-grand-cw",
+      "name": "VIRginia International Raceway - Grand (CW)",
+      "shortName": "VIR Grand CW",
+      "venue": "VIRginia International Raceway",
+      "cityState": "Alton, VA",
+      "state": "VA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 6672.6,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 36.56198,
+        "longitude": -79.206741
+      },
+      "version": 1,
+      "file": "tracks/vir-grand-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "vir-north-cw",
+      "name": "VIRginia International Raceway - North (CW)",
+      "shortName": "VIR North CW",
+      "venue": "VIRginia International Raceway",
+      "cityState": "Alton, VA",
+      "state": "VA",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 4538.4,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 36.563838,
+        "longitude": -79.206853
+      },
+      "version": 1,
+      "file": "tracks/vir-north-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "pacific-raceways-ccw",
+      "name": "Pacific Raceways (CCW)",
+      "shortName": "Pacific CCW",
+      "venue": "Pacific Raceways",
+      "cityState": "Kent, WA",
+      "state": "WA",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 3622.0,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 47.320363,
+        "longitude": -122.144012
+      },
+      "version": 1,
+      "file": "tracks/pacific-raceways-ccw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "ridge-course-2-ccw",
+      "name": "The Ridge Motorsports Park - Course 2 (CCW)",
+      "shortName": "The Ridge Course 2 CCW",
+      "venue": "The Ridge Motorsports Park",
+      "cityState": "Shelton, WA",
+      "state": "WA",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 3944.0,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 47.256339,
+        "longitude": -123.19095
+      },
+      "version": 1,
+      "file": "tracks/ridge-course-2-ccw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "ridge-full-ccw",
+      "name": "The Ridge Motorsports Park - Full (CCW)",
+      "shortName": "The Ridge Full CCW",
+      "venue": "The Ridge Motorsports Park",
+      "cityState": "Shelton, WA",
+      "state": "WA",
+      "country": "USA",
+      "direction": "CCW",
+      "lengthMeters": 4332.9,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 47.241238,
+        "longitude": -123.159789
+      },
+      "version": 1,
+      "file": "tracks/ridge-full-ccw.json",
+      "verificationStatus": "estimated_straight"
+    },
+    {
+      "id": "milwaukee-mile-cw",
+      "name": "Milwaukee Mile (CW)",
+      "shortName": "Milwaukee CW",
+      "venue": "Milwaukee Mile",
+      "cityState": "West Allis, WI",
+      "state": "WI",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2870.5,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 43.020991,
+        "longitude": -88.011042
+      },
+      "version": 1,
+      "file": "tracks/milwaukee-mile-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "road-america-cw",
+      "name": "Road America (CW)",
+      "shortName": "Road America CW",
+      "venue": "Road America",
+      "cityState": "Elkhart Lake, WI",
+      "state": "WI",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 6493.4,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 43.79881,
+        "longitude": -87.996434
+      },
+      "version": 1,
+      "file": "tracks/road-america-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "summit-point-jefferson-cw",
+      "name": "Summit Point Motorsports Park - Jefferson (CW)",
+      "shortName": "Summit Point Jefferson CW",
+      "venue": "Summit Point Motorsports Park",
+      "cityState": "Summit Point, WV",
+      "state": "WV",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 2592.5,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 39.238026,
+        "longitude": -77.972334
+      },
+      "version": 1,
+      "file": "tracks/summit-point-jefferson-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "summit-point-main-cw",
+      "name": "Summit Point Motorsports Park - Main (CW)",
+      "shortName": "Summit Point Main CW",
+      "venue": "Summit Point Motorsports Park",
+      "cityState": "Summit Point, WV",
+      "state": "WV",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3218.6,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 39.237059,
+        "longitude": -77.972381
+      },
+      "version": 1,
+      "file": "tracks/summit-point-main-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    },
+    {
+      "id": "summit-point-shenandoah-cw",
+      "name": "Summit Point Motorsports Park - Shenandoah (CW)",
+      "shortName": "Summit Point Shenandoah CW",
+      "venue": "Summit Point Motorsports Park",
+      "cityState": "Summit Point, WV",
+      "state": "WV",
+      "country": "USA",
+      "direction": "CW",
+      "lengthMeters": 3394.5,
+      "sectorCount": 3,
+      "center": {
+        "latitude": 39.240852,
+        "longitude": -77.978758
+      },
+      "version": 1,
+      "file": "tracks/summit-point-shenandoah-cw.json",
+      "verificationStatus": "pit_straight_inferred"
+    }
+  ]
+}
